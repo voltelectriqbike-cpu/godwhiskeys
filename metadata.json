@@ -1,0 +1,6 @@
+{
+  "name": "Dom Whisky Polska",
+  "description": "Specjalistyczny katalog i sklep z whisky szkocką, irlandzką, bourbonem, whisky japońską oraz edycjami kolekcjonerskimi w Polsce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
